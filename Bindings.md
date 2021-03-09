@@ -16,7 +16,7 @@ Bindings sind die Verbindung zwischen View und ViewModel.
 
 #### ViewModel
 ```C#
-using Microsoft.Toolkit.Mvvm;
+using Microsoft.Toolkit.Mvvm.ComponentModel;
 
 namespace Beispiel.Viemodels
 {
@@ -33,7 +33,7 @@ namespace Beispiel.Viemodels
 ```
 
 ```C#
-using Microsoft.Toolkit.Mvvm;
+using Microsoft.Toolkit.Mvvm.ComponentModel;
 
 namespace Beispiel.Viemodels
 {
@@ -56,7 +56,7 @@ namespace Beispiel.Viemodels
 ```
 
 ```C#
-using Microsoft.Toolkit.Mvvm;
+using Microsoft.Toolkit.Mvvm.ComponentModel;
 
 namespace Beispiel.Viemodels
 {
