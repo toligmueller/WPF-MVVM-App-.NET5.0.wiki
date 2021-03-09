@@ -1,6 +1,9 @@
 Bindings sind die Verbindung zwischen View und ViewModel.
 
 #### View
+
+Im View können diese an jeden beliebigen Parameter gebunden werden.
+
 ```XAML
 <Window x:Class="Beispiel.MainWindowView"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
