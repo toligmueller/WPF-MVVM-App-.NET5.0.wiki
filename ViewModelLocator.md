@@ -30,9 +30,9 @@ namespace Beispiel.ViewModels
     {
         public IServiceProvider Services { get; }
 
-        public MainViewModel BeispielAVM => Services.GetService<BeispielAViewModel>();
-        public MainPageViewModel BeispielBVM => Services.GetService<BeispielAViewModel>();
-        public AboutPageViewModel BeispielCVM => Services.GetService<BeispielAViewModel>();
+        public BeispielAViewModelBeispielAVM => Services.GetService<BeispielAViewModel>();
+        public BeispielBViewModelBeispielBVM => Services.GetService<BeispielBViewModel>();
+        public BeispielCViewModelBeispielCVM => Services.GetService<BeispielCViewModel>();
 
         public ViewModelLocator()
         {
