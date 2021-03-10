@@ -7,7 +7,7 @@ Für eine nahtlose Implementation in WPF werden wir *Microsoft.Toolkit.Mvvm.Inpu
 #### View
 
 ```XAML
-<Window x:Class="Beispiel.MainWindowView"
+<Window x:Class="Beispiel.Views.MainWindowView"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	Title="MainViewWindow" 
@@ -65,7 +65,7 @@ namespace Beispiel.Viemodels
 #### View
 
 ```XAML
-<Window x:Class="Beispiel.MainWindowView"
+<Window x:Class="Beispiel.Views.MainWindowView"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	Title="MainViewWindow" 
@@ -106,7 +106,7 @@ Hier nötigen wir das NuGet-Package: *Microsoft.Xaml.Behaviors.Wpf*
 #### View
 
 ```XAML
-<Window x:Class="Beispiel.MainWindowView"
+<Window x:Class="Beispiel.Views.MainWindowView"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:i="http://schemas.microsoft.com/xaml/behaviors"
