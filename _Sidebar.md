@@ -7,6 +7,7 @@
 - IsBusy Binding
 - [Logging](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Logging)
 - Localizierung
+- Global Exception Handler
 
 # [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - Messenger
