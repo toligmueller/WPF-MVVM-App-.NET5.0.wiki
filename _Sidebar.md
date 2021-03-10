@@ -3,9 +3,10 @@
 - [Bindings](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Bindings)
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
 - [Converters](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Converters)
-- Logging
-- Localizierung
 - INotifyPropertyChanged Event Listener
+- IsBusy Binding
+- [Logging](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Logging)
+- Localizierung
 
 # [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - Messenger
@@ -13,6 +14,3 @@
 - Services
 - [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
 - Unit Tests
-
-# [Helpers](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Helpers)
-- IsBusy Binding
