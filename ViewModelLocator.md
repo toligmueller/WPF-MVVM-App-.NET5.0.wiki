@@ -1,6 +1,6 @@
 Beim ViewModelLocator handelt es sich um eine Helfer-Klasse für die Zuweisung von ViewModels zu ihren Views.
 
-##### Beispiel Code Basis
+#### Beispiel Code Basis
 
 ```XAML
 <Page x:Class="Beispiel.Views.BeispielAView"
