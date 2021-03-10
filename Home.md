@@ -1,1 +1,1 @@
-Welcome to the WPF-MVVM-App-.NET5.0 wiki!
+Als MVVM Framework wird *Microsoft.Toolkit.Mvvm* verwendet und erweitert.
