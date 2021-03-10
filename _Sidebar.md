@@ -4,3 +4,4 @@
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
 # [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - [ViewModelLocator](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/ViewModelLocator)
+- [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
