@@ -80,7 +80,7 @@ namespace Beispiel.ViewModels
         public RelayCommand GoToAboutUsCmd => new(
             () =>
             {
-				FrameNavigationService.Navigate(new Uri("Views/AboutUsPageView.xaml", UriKind.RelativeOrAbsolute));
+		FrameNavigationService.Navigate(new Uri("Views/AboutUsPageView.xaml", UriKind.RelativeOrAbsolute));
             },
             () => FrameNavigationService.CanNavigateTo(new Uri("Views/AboutUsPageView.xaml", UriKind.RelativeOrAbsolute);
         );
@@ -101,7 +101,7 @@ namespace Beispiel.ViewModels
         Width="800"
         DataContext="{Binding AboutUsPageVM, Source={StaticResource Locator}}">
     <Grid>
-		<Label Content="Wir sind echt cool!"/>
+	<Label Content="Wir sind echt cool!"/>
     </Grid>
 </Page>
 ````
