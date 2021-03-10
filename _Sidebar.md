@@ -1,5 +1,5 @@
-# Basics
+# [Basics](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Basics)
 - [Bindings](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Bindings)
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
-# Erweitert
+# [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - [ViewModelLocator](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/ViewModelLocator)
