@@ -24,4 +24,4 @@
 #### [MahApps Metro](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/MahApps)
 - [Get Started (external)](https://mahapps.com/docs/guides/quick-start)
 - [IconPacks](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-IconPacks)
-- [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5DMahApps%5D-Hambuger-Menu)
+- [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-Hambuger-Menu)
