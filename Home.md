@@ -1,0 +1,1 @@
+Dieses Wiki ist als Nachschlagewerk für meine MVVM Interpretation gedacht.
