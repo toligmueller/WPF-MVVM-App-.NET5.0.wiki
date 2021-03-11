@@ -1,5 +1,5 @@
 # Dieses Wiki ist als Nachschlagewerk für meine MVVM Interpretation gedacht.
-# [Get Started](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Get-Started)
+# [Get Started](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki)
 # [Basics](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Basics)
 - [Bindings](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Bindings)
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
@@ -7,7 +7,7 @@
 - Styling
 - INotifyPropertyChanged Event Listener
 
-# [Custom]()
+# [Custom](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Custom)
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
 - [Logging](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Logging)
 - Localizierung
@@ -20,9 +20,9 @@
 - [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
 - Unit Tests
 
-# [UI Libraries]()
-### Telerik
-### MahApps Metro
+# [UI Libraries](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/UI-Libraries)
+### [Telerik](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Telerik)
+### [MahApps Metro](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/MahApps)
 - [Get Started (external)](https://mahapps.com/docs/guides/quick-start)
 - IconPacks
-- [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Hambuger-Menu)
+- [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/MahApps-Hambuger-Menu)
