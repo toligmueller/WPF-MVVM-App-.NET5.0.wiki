@@ -7,6 +7,7 @@
 - [Converters](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Converters)
 - Styling
 - INotifyPropertyChanged Event Listener
+- Model Validation
 
 ## [Custom](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Custom)
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
