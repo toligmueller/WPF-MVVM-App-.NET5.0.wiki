@@ -23,4 +23,5 @@
 ### Telerik
 ### MahApps Metro
 - Get Started
+- IconPacks
 - Hamburger Menu
