@@ -20,6 +20,6 @@
 - Unit Tests
 
 # [UI Libraries]()
-## Telerik
-## MahApps Metro
+### Telerik
+### MahApps Metro
 - Hamburger Menu
