@@ -15,7 +15,7 @@
 - Global Exception Handler
 
 ## [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
-- Messenger
+- [Messenger](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Messenger)
 - [ViewModelLocator](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/ViewModelLocator)
 - Services
 - [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
@@ -25,5 +25,5 @@
 #### [Telerik](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Telerik)
 #### [MahApps Metro](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/MahApps)
 - [Get Started (external)](https://mahapps.com/docs/guides/quick-start)
-- IconPacks
-- [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/MahApps-Hambuger-Menu)
+- [IconPacks](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-IconPacks)
+- [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-Hambuger-Menu)
