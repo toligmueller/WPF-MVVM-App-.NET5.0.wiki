@@ -1,4 +1,4 @@
-[Home](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki)
+[Get Started](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki)
 # [Basics](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Basics)
 - [Bindings](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Bindings)
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
@@ -22,6 +22,6 @@
 # [UI Libraries]()
 ### Telerik
 ### MahApps Metro
-- [Quick Start (external)](https://mahapps.com/docs/guides/quick-start)
+- [Get Started (external)](https://mahapps.com/docs/guides/quick-start)
 - IconPacks
 - [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Hambuger-Menu)
