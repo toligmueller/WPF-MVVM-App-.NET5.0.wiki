@@ -172,7 +172,7 @@ namespace Beispiel.ViewModels
             {
                 if (SelectedMenuItem != null && SelectedMenuItem.IsNavigation)
                 {
-                    NavigationService.Navigate(SelectedMenuItem.NavigationDestination);
+                    FrameNavigationService.Navigate(SelectedMenuItem.NavigationDestination);
                 }
             },
             () => true
