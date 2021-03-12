@@ -148,8 +148,6 @@ namespace Beispiel.ViewModels
             });
         }
 
-        public Utils.FrameNavigationService NavigationService { get; } = new Utils.FrameNavigationService(new Uri("Views/MainPageView.xaml", UriKind.RelativeOrAbsolute));
-
         private Models.MenuItem selectedMenuItem;
         public Models.MenuItem SelectedMenuItem
         {
