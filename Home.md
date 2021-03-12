@@ -9,17 +9,16 @@
 - INotifyPropertyChanged Event Listener
 - Model Validation
 
-## [Custom](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Custom)
+## [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
 - [Logging](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Logging)
 - Localizierung
 - Global Exception Handler
-
-## [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - [Messenger](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Messenger)
 - [ViewModelLocator](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/ViewModelLocator)
 - Services
 - [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
+- Entity Framework Core
 - Unit Tests
 
 ## [UI Libraries](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/UI-Libraries)
