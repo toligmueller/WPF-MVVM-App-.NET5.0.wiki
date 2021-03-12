@@ -87,7 +87,7 @@ namespace Beispiel.Models
     <Grid>
         <mah:HamburgerMenu DisplayMode="CompactOverlay"
                            IsPaneOpen="False"
-                           Content="{Binding NavigationService.Frame}"
+                           Content="{Binding FrameNavigationService.Frame}"
                            ItemTemplate="{StaticResource MenuItemTemplate}"
                            ItemsSource="{Binding Menu}"
                            SelectedItem="{Binding SelectedMenuItem}"
