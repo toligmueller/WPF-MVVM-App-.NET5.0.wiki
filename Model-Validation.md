@@ -47,10 +47,6 @@ namespace Beispiel.ViewModels
     public class BeispielViewModel : ObservableObject
     {
         public BeispielModel Beispiel {get; set;} = new BeispielModel();
-        {
-            get => _inhalt;
-            set => SetProperty(ref _inhalt, value);
-        }
     }
 }
 ```
