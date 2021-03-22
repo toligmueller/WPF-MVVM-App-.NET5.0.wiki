@@ -20,7 +20,7 @@
 - [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
 - Entity Framework Core
 - Unit Tests
-- [Worker](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Async-Worker)
+- [Async Worker](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Async-Worker)
 
 ## [UI Libraries](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/UI-Libraries)
 #### [Telerik](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Telerik)
