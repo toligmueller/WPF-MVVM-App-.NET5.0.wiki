@@ -23,7 +23,7 @@ using Microsoft.Toolkit.Mvvm.ComponentModel;
 
 namespace Beispiel.Viemodels
 {
-    public class BeispielViewModel
+    public class BeispielViewModel : ObservableObject
     {
         public string Inhalt 
         {
