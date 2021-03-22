@@ -27,3 +27,4 @@
 - [Get Started (external)](https://mahapps.com/docs/guides/quick-start)
 - [IconPacks](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-IconPacks)
 - [Hamburger Menu](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-Hambuger-Menu)
+- [Progress Ring with Shadow](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/%5BMahApps%5D-Progress-Ring-with-Shadow)
