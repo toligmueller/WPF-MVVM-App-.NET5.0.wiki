@@ -1,7 +1,7 @@
 ```XAML
 <Border Background="#70000000"
         Margin="-10"
-        Visibility="{Binding IsBusy, Converter={StaticResource BoolToVisibility}}">
+        Visibility="{Binding IsBusy, Converter={StaticResource BoolToVisibilityConverter}}">
 	<Border.Effect>
 	    <DropShadowEffect Opacity="2"/>
 	</Border.Effect>
