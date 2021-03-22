@@ -32,7 +32,6 @@ private void ProgressChanged(object sender, ProgressChangedEventArgs e)
     }
     if (e.ProgressPercentage != 100)
     {
-        // Wenn Aufgabe beendet wurde.
         IsBusy = true;
     }
 }
