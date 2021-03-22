@@ -1,3 +1,4 @@
+### Model
 ```c#
 using Microsoft.Toolkit.Mvvm.ComponentModel;
 using System.ComponentModel;
@@ -36,6 +37,25 @@ namespace Beispiel.Models
 }
 ```
 
+### Viewmodel
+```c#
+using Microsoft.Toolkit.Mvvm.ComponentModel;
+using Beispiel.Models;
+
+namespace Beispiel.ViewModels
+{
+    public class BeispielViewModel : ObservableObject
+    {
+        public BeispielModel Beispiel {get; set;} = new BeispielModel();
+        {
+            get => _inhalt;
+            set => SetProperty(ref _inhalt, value);
+        }
+    }
+}
+```
+
+### View
 ```XAML
 <Window x:Class="Beispiel.Views.MainWindowView"
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -44,7 +64,7 @@ namespace Beispiel.Models
         Height="300" 
         Width="300">
     <Grid>
-	<TextBox Text={Binding Inhalt, ValidatesOnDataErrors="True"}/>
+        <TextBox Text={Binding Inhalt, ValidatesOnDataErrors="True"}/>
     </Grid>
 </Window>
 ```
