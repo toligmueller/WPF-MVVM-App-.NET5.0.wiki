@@ -7,6 +7,7 @@
 - Styling
 - INotifyPropertyChanged Event Listener
 - [Model Validation](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Model-Validation)
+- ObservableCollections
 
 ## [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
@@ -19,7 +20,7 @@
 - [FrameNavigationService](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/FrameNavigationService)
 - Entity Framework Core
 - Unit Tests
-- ObservableCollections
+- Async Worker
 
 ## [UI Libraries](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/UI-Libraries)
 #### [Telerik](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Telerik)
