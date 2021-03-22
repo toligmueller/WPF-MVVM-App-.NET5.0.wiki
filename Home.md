@@ -1,13 +1,12 @@
 # Nachschlagewerk
 
-## [Get Started](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki)
 ## [Basics](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Basics)
 - [Bindings](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Bindings)
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
 - [Converters](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Converters)
 - Styling
 - INotifyPropertyChanged Event Listener
-- Model Validation
+- [Model Validation](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Model-Validation)
 
 ## [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
