@@ -1,3 +1,7 @@
+# DEPRECATED
+Eine neuere Implementierung ist mit "INotifyDataErrorInfo" machen.
+#
+
 ### Model
 ```c#
 using Microsoft.Toolkit.Mvvm.ComponentModel;
