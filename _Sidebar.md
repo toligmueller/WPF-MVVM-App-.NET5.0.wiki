@@ -15,7 +15,6 @@
 ***
 
 #### [Fortgeschritten](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Fortgeschritten)
-
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
 - [Logging](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Logging)
 - Lokalisierung
