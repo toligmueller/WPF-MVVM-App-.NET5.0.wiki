@@ -22,6 +22,8 @@
 - Unit Tests
 - [Async Worker](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Async-Worker)
 
+# [Microsoft Toolkit Mvvm Custom](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Microsoft-Toolkit-Mvvm-Custom)
+
 ## [UI Libraries](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/UI-Libraries)
 #### [Telerik](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Telerik)
 #### [MahApps Metro](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/MahApps)
