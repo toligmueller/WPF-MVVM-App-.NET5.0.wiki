@@ -3,20 +3,18 @@
 ***
 
 #### [Basics](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Basics)
-
 - [Visibility](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Visibility)
 - Styling
 - [Converters](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Converters)
 - INotifyPropertyChanged Event Listener
 - ObservableCollections
-
 - [Bindings](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Bindings)
 - [Commands](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Commands)
 - ~~[Model Validation](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Model-Validation)~~
 
 ***
 
-#### [Fortgeschritten](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
+#### [Fortgeschritten](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Fortgeschritten)
 
 - [IsBusy Binding](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/IsBusy-Binding)
 - [Logging](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Logging)
@@ -31,8 +29,7 @@
 
 ***
 
-#### [Erweitert]()
-
+#### [Erweitert](https://github.com/toligmueller/WPF-MVVM-App-.NET5.0/wiki/Erweitert)
 - Unit Tests
 - Entity Framework Core
 
