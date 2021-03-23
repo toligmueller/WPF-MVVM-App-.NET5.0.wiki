@@ -1,5 +1,5 @@
 # Nachschlagewerk
-## Idee des Projeks
+## Idee des Projekts
 ## Was ist C#?
 ## Was ist WPF?
 ## Was ist MVVM?
